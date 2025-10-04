@@ -1,0 +1,27 @@
+<div class="logo">
+    <!-- <img width="80" alt="Logo" src="../../../assets/img/list.svg" /> -->
+    <i class="fas fa-address-book icono"></i>
+</div>
+
+<div class="home-cards">
+    <div class="mt-5 mb-4 justify-content-center">
+        <div class="card text-center p-4 card-contacts">
+            <h1> {{contacts}} </h1>
+            <hr>
+            <span>Total Contactos</span>
+        </div>
+    </div>
+    <div class="mb-4 justify-content-center">
+        <div class="card text-center p-4 card-contacts">
+            <h1> {{birthday}}</h1>
+            <hr>
+            <span>Happy Birthday Today</span>
+        </div>
+    </div>
+    <div class="justify-content-center">
+        <a class="btn btn-lg btn-dark btn-contacts" [routerLink]="['/contact-list']">
+            Mis contactos
+        </a>
+    </div>
+
+</div>

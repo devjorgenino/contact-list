@@ -1,0 +1,37 @@
+<div class="logo">
+    <!-- <img width="80" alt="Logo" src="../../../assets/img/list.svg" /> -->
+    <i class="fas fa-users icono"></i>
+</div>
+
+<div class="container mt-5">
+    <div class="">
+        <a class="btn btn-dark btn-form-add" [routerLink]="['/contact-form']"><i class="fas fa-user-plus mr-2"></i> Nuevo Contacto</a>
+    </div>
+    <div class="mt-4 pb-4">
+        <ul class="list-group">
+            <li class="list-group-item mb-4" *ngFor="let contact of contacts; let i = index">
+                <div class="card w-100">
+                    <div class="card-body card-fila">
+                        <div class="column d-flex">
+                            <!-- <img src="../../../assets/img/avatar.png" class="img-contact img-fluid" alt="img-contact"> -->
+                            <i class="fas fa-user-circle icono2"></i>
+                            <div class="ml-4 card-info">
+                                <h5 class="mb-2"><b class="mr-2">Nombres:</b> {{contact.nombre}}</h5>
+                                <p class="mb-2"><b class="mr-2">Teléfono:</b> {{contact.telefono}}</p>
+                                <span><b class="mr-2">Fecha de Cumpleaños:</b> {{contact.fechanac}}</span>
+                            </div>
+                        </div>
+                        <div class="column botones ml-auto">
+                            <button class="btn btn-primary mr-2" [routerLink]="['/contact', i]"> <i class="fas fa-user-edit"></i> Update</button>
+                            <button class="btn btn-danger" (click)="deleteContact(contact)">  <i class="fas fa-user-times"></i> Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<div class="container" *ngIf="contacts.length == 0">
+    <h3 class="text-center">No hay contactos en la lista.</h3>
+</div>

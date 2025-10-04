@@ -1,0 +1,50 @@
+<div class="logo">
+    <!-- <img width="80" alt="Logo" src="../../../assets/img/list.svg" /> -->
+    <i class="fas fa-user-edit icono"></i>
+</div>
+
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between aligh-items-center">
+        <a class="btn btn-primary btn-form-back mr-4" [routerLink]="['/contact-list']"><i class="fas fa-arrow-alt-circle-left mr-2"></i>Volver</a>
+        <a class="btn btn-dark btn-form-update disabled d-none" [routerLink]="['/contact-form']">Actualizar Contacto</a>
+    </div>
+
+    <div class="mt-5 pb-5">
+        <h3 class="mb-3">Actualizar Contacto</h3>
+        <div class="card w-100">
+            <form class="form-contact" (submit)="updateContact(newId, newName, newTelefono, newDireccion, newFechanac)">
+                <div class="form-group">
+                    <label for="exampleFormControlInput1">Número de Identificación</label>
+                    <input type="number" class="form-control" readonly value="{{contact.identificacion}}" id="exampleFormControlInput1" #newId>
+                </div>
+
+                <div class="form-group">
+                    <label for="exampleFormControlInput2">Nombre Completo</label>
+                    <input type="text" class="form-control" value="{{contact.nombre}}" id="exampleFormControlInput2" #newName>
+                </div>
+
+                <div class="form-group">
+                    <label for="exampleFormControlInput3">Celular</label>
+                    <input type="number" class="form-control" value="{{contact.telefono}}" id="exampleFormControlInput3" #newTelefono>
+                </div>
+
+                <div class="form-group">
+                    <label for="exampleFormControlInput4">Dirección</label>
+                    <input type="text" class="form-control" value="{{contact.direccion}}" id="exampleFormControlInput4" #newDireccion>
+                </div>
+
+                <div class="form-group">
+                    <label for="exampleFormControlInput5">Fecha de Cumpleaños</label>
+                    <input type="date" class="form-control" value="{{contact.fechanac}}" id="exampleFormControlInput5" #newFechanac>
+                </div>
+
+                <div class="d-flex justify-content-between aligh-items-center mt-4">
+                    <button class="btn btn-primary btn-form"><i class="fas fa-save mr-2"></i> Guardar</button>
+                    <button class="btn btn-secondary btn-form" [routerLink]="['/contact-list']"><i class="fas fa-times-circle mr-2"></i> Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</div>

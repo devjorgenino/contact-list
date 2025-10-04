@@ -1,0 +1,15 @@
+a {
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+a:hover {
+    color: white;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+a span {
+    margin-left: 10px;
+}

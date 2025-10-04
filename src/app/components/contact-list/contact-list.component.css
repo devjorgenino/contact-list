@@ -1,0 +1,95 @@
+.logo {
+    margin-top: 50px;
+    width: 140px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.icono {
+    font-size: 100px;
+    color: white
+}
+
+.btn-form-add {
+    display: flex;
+    color: white;
+    height: 50px;
+    width: 200px;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+    margin-left: auto !important;
+    border-radius: 10px;
+}
+
+.card {
+    border: none;
+}
+
+.card-fila {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.column {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* display: flex;
+    flex-direction: column; */
+}
+
+.icono2 {
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+
+.btn-form-add:hover {
+    color: #000000;
+    background-color: white;
+}
+
+.img-contact {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    align-self: center;
+}
+
+.card-info {
+    border-left: 2px solid #000000;
+    padding: 30px;
+}
+
+.card-btn {
+    border-right: 2px solid #000000;
+    padding: 30px;
+}
+
+@media (min-width: 345px) and (max-width: 576px) {
+    .card-fila {
+        display: block;
+        justify-content: center;
+        align-items: center;
+    }
+    .botones {
+        margin-top: 25px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 765px) {
+    .card-fila {
+        display: block;
+        justify-content: center;
+        align-items: center;
+    }
+    .botones {
+        margin-top: 25px;
+    }
+}
